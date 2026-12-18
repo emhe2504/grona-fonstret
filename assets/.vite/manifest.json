@@ -1,0 +1,17 @@
+{
+  "src/css/main.css": {
+    "file": "style-B_SY1GJM.css",
+    "name": "style",
+    "names": [
+      "style.css"
+    ],
+    "src": "src/css/main.css",
+    "isEntry": true
+  },
+  "src/js/main.js": {
+    "file": "main-BvRk9kiK.js",
+    "name": "main",
+    "src": "src/js/main.js",
+    "isEntry": true
+  }
+}

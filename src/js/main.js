@@ -1,0 +1,1 @@
+// Huvudfil för JavaScript – Gröna Fönstret
