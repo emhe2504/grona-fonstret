@@ -4,6 +4,8 @@
 <head>
     <meta charset="<?php bloginfo('charset'); ?>">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png"
+        href="<?php echo esc_url(get_theme_file_uri('/images/favicon.png')); ?>">
     <?php wp_head(); ?>
 </head>
 
@@ -11,7 +13,24 @@
     <?php wp_body_open(); ?>
 
     <header class="site-header">
-        <a href="<?php echo esc_url(home_url('/')); ?>">
-            <?php bloginfo('name'); ?>
-        </a>
+
+        <div class="header-top">
+
+            <div class="header-logo">
+                
+            </div>
+
+            <div class="header-brand">
+                <h1>Gröna Fönstret</h1>
+            </div>
+
+        </div>
+
+        <nav class="main-navigation">
+            
+        </nav>
+
     </header>
+</body>
+
+</html>

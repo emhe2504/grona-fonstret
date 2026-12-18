@@ -1,5 +1,6 @@
 <?php
 
+// Laddar in CSS- och JavaScript-filer som byggts med Vite
 function grona_fonstret_enqueue_assets()
 {
 
@@ -39,3 +40,24 @@ function grona_fonstret_enqueue_assets()
 }
 
 add_action('wp_enqueue_scripts', 'grona_fonstret_enqueue_assets');
+
+
+// Grundinställningar för WordPress-temat
+function grona_fonstret_theme_setup()
+{
+    // Aktivera stöd för automatiska sidtitlar
+    add_theme_support('title-tag');
+
+    // Aktivera stöd för logotyp
+    add_theme_support('custom-logo');
+
+    // Aktivera stöd för utvalda bilder
+    add_theme_support('post-thumbnails');
+
+    // Registrera menyplatser
+    register_nav_menus([
+        'primary' => 'Huvudmeny'
+    ]);
+}
+
+add_action('after_setup_theme', 'grona_fonstret_theme_setup');

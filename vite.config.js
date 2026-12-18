@@ -7,7 +7,7 @@ export default defineConfig({
   build: {
     outDir: 'assets',
     assetsDir: '',
-    emptyOutDir: false,
+    emptyOutDir: true,
     manifest: true,
 
     rollupOptions: {
