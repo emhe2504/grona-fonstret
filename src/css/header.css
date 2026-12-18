@@ -1,0 +1,55 @@
+.site-header {
+    background-color: #5F6F52;
+    width: 100%;
+    padding: 5px 0 45px 0;
+}
+
+.custom-logo {
+    width: 70px;
+    height: auto;
+    margin-left: 5px;
+}
+
+.header-brand {
+    text-align: center;
+    color: #EEE7DA;
+    line-height: 0.5;
+}
+
+.header-brand h1 {
+    font-size: 140px;
+    margin: 5px 0 25px 0;
+    font-weight: 500;
+}
+
+.header-brand h2 {
+    font-size: 22px;
+    font-weight: 400;
+    width: 90%;
+    margin: 0 auto;
+    padding-bottom: 1em;
+    border-bottom: 1px solid #EEE7DA;
+    text-align: center;
+}
+
+.main-navigation {
+    display: flex;
+    justify-content: center;
+    margin-top: 3em;
+}
+
+.main-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-menu a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #EEE7DA;
+}

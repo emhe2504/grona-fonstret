@@ -17,20 +17,31 @@
         <div class="header-top">
 
             <div class="header-logo">
-                
+                <?php
+                if (has_custom_logo()) {
+                    the_custom_logo();
+                } else {
+                    bloginfo('name');
+                }
+                ?>
             </div>
 
             <div class="header-brand">
-                <h1>Gröna Fönstret</h1>
+                <h1><?php bloginfo('name'); ?></h1>
+                <h2><?php echo esc_html(get_theme_mod('header_subtitle', 'BLOMSTERHANDEL OCH FLORIST')); ?></h2>
             </div>
 
         </div>
 
-        <nav class="main-navigation">
-            
+        <nav class="main-navigation" aria-label="Huvudmeny">
+            <?php
+            wp_nav_menu([
+                'theme_location' => 'primary',
+                'container' => false,
+                'menu_class' => 'main-menu',
+                'fallback_cb' => false
+            ]);
+            ?>
         </nav>
 
     </header>
-</body>
-
-</html>
