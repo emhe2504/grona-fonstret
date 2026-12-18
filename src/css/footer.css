@@ -1,0 +1,88 @@
+.site-footer {
+    background-color: #5F6F52;
+    width: 100%;
+    padding: 45px 0 45px 0;
+}
+
+.footer-brand {
+    text-align: center;
+    color: #EEE7DA;
+}
+
+.footer-brand h2 {
+    font-family: "Lora", serif;
+}
+
+.footer-brand p {
+    font-family: "Lora", serif;
+    width: 90%;
+    margin: 0 auto;
+    padding-bottom: 3%;
+    border-bottom: 1px solid #EEE7DA;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: flex-start;
+    gap: 120px;
+    width: 90%;
+    margin: 2% auto;
+}
+
+.footer-content>div {
+    flex: 0 1 200px;
+}
+
+.footer-content h3 {
+    font-size: 16px;
+    color: #F2F1EB;
+}
+
+.footer-content p {
+    font-size: 14px;
+    color: #EEE7DA;
+    text-decoration: none;
+}
+
+.footer-menu {
+    list-style: none;
+    padding: 0;
+    margin-top: 0;
+    line-height: 2;
+}
+
+.footer-menu li {
+    margin: 0;
+    padding: 0;
+}
+
+.footer-menu a {
+    text-decoration: none;
+    color: #EEE7DA;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.explore-head {
+    margin-bottom: 3px;
+}
+
+.footer-bottom,
+.footer-bottom a {
+    text-align: center;
+    color: #EEE7DA;
+    text-decoration: none;
+}
+
+.footer-bottom p {
+    width: 90%;
+    margin: 0 auto;
+    padding-top: 3%;
+    border-top: 1px solid #EEE7DA;
+    text-align: center;
+}
+
+.footer-bottom a {
+    font-weight: 600;
+}

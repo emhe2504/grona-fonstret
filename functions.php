@@ -70,11 +70,13 @@ function grona_fonstret_theme_setup()
 
     // Registrera menyplatser
     register_nav_menus([
-        'primary' => 'Huvudmeny'
+        'primary' => 'Huvudmeny',
+        'footer-menu' => 'Footer-meny'
     ]);
 }
 
 add_action('after_setup_theme', 'grona_fonstret_theme_setup');
+
 
 // Anpassa underrubriken i headern
 function grona_fonstret_customize_register($wp_customize)
@@ -97,3 +99,137 @@ function grona_fonstret_customize_register($wp_customize)
 }
 
 add_action('customize_register', 'grona_fonstret_customize_register');
+
+
+
+// Anpassa innehållet i footern
+function grona_fonstret_footer_customize_register($wp_customize)
+{
+    // Skapa en egen sektion
+    $wp_customize->add_section('footer_settings', [
+        'title' => 'Footer-inställningar',
+        'priority' => 31
+    ]);
+
+    // Fält för adress
+    $wp_customize->add_setting('footer_address', [
+        'default' => '',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    $wp_customize->add_control('footer_address', [
+        'label' => 'Adress',
+        'section' => 'footer_settings',
+        'type' => 'text'
+    ]);
+
+    // Fält för telefonnummer
+    $wp_customize->add_setting('footer_phone', [
+        'default' => '',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    $wp_customize->add_control('footer_phone', [
+        'label' => 'Telefonnummer',
+        'section' => 'footer_settings',
+        'type' => 'text'
+    ]);
+
+    // Fält för e-post
+    $wp_customize->add_setting('footer_email', [
+        'default' => '',
+        'sanitize_callback' => 'sanitize_email'
+    ]);
+
+    $wp_customize->add_control('footer_email', [
+        'label' => 'E-postadress',
+        'section' => 'footer_settings',
+        'type' => 'email'
+    ]);
+
+
+    // Extra adressrad: postnummer och ort
+    $wp_customize->add_setting('footer_postal_address', [
+        'default' => '',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    $wp_customize->add_control('footer_postal_address', [
+        'label' => 'Postnummer och ort',
+        'section' => 'footer_settings',
+        'type' => 'text'
+    ]);
+
+    // Öppettider måndag–fredag
+    $wp_customize->add_setting('footer_hours_weekdays', [
+        'default' => '',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    $wp_customize->add_control('footer_hours_weekdays', [
+        'label' => 'Öppettider Måndag–fredag',
+        'section' => 'footer_settings',
+        'type' => 'text'
+    ]);
+
+    // Öppettider lördag
+    $wp_customize->add_setting('footer_hours_saturday', [
+        'default' => '',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    $wp_customize->add_control('footer_hours_saturday', [
+        'label' => 'Öppettider Lördag',
+        'section' => 'footer_settings',
+        'type' => 'text'
+    ]);
+
+    // Öppettider söndag
+    $wp_customize->add_setting('footer_hours_sunday', [
+        'default' => '',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    $wp_customize->add_control('footer_hours_sunday', [
+        'label' => 'Öppettider Söndag',
+        'section' => 'footer_settings',
+        'type' => 'text'
+    ]);
+
+    // Rubrik för kontaktuppgifter
+    $wp_customize->add_setting('footer_contact_heading', [
+        'default' => 'Hitta hit',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    $wp_customize->add_control('footer_contact_heading', [
+        'label' => 'Rubrik för kontaktuppgifter',
+        'section' => 'footer_settings',
+        'type' => 'text'
+    ]);
+
+    // Rubrik för öppettider
+    $wp_customize->add_setting('footer_hours_heading', [
+        'default' => 'Öppettider',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    $wp_customize->add_control('footer_hours_heading', [
+        'label' => 'Rubrik för öppettider',
+        'section' => 'footer_settings',
+        'type' => 'text'
+    ]);
+
+    // Rubrik för utforska
+    $wp_customize->add_setting('footer_explore_heading', [
+        'default' => 'Utforska',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    $wp_customize->add_control('footer_explore_heading', [
+        'label' => 'Rubrik för utforska',
+        'section' => 'footer_settings',
+        'type' => 'text'
+    ]);
+}
+add_action('customize_register', 'grona_fonstret_footer_customize_register');
