@@ -107,7 +107,7 @@
 
                             <!-- Sidans titel blir titel på kortet -->
                             <div class="help-card-content">
-                                <h3><?php the_title(); ?></h3>
+                                <h4><?php the_title(); ?></h4>
 
                                 <!-- Undertitel hämtas från custom fields -->
                                 <p>
@@ -137,8 +137,40 @@
 
         <div class="news-cards">
 
-        </div>
+            <?php
+            $news_query = new WP_Query([
+                'post_type' => 'post',
+                'post_status' => 'publish',
+                'posts_per_page' => 1
+            ]);
 
+            if ($news_query->have_posts()) {
+                while ($news_query->have_posts()) {
+                    $news_query->the_post();
+            ?>
+
+                    <article class="news-card">
+
+                        <!-- Nyhetens text -->
+                        <div class="news-text">
+                            <h4><?php the_title(); ?></h4>
+                            <?php the_excerpt(); ?>
+                        </div>
+
+                        <!-- Nyhetens bild -->
+                        <div class="news-card-image">
+                            <?php the_post_thumbnail('medium'); ?>
+                        </div>
+
+                    </article>
+
+            <?php
+                }
+                wp_reset_postdata();
+            }
+            ?>
+
+        </div>
     </section>
 
 </main>

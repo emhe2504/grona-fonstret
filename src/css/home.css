@@ -76,7 +76,7 @@
 .news h3 {
     font-size: 26px;
     color: #5F6F52;
-    margin-left: 1%;
+    margin-left: 2%;
 }
 
 .help-cards {
@@ -106,7 +106,41 @@
     text-decoration: none;
 }
 
-.help-card h3 {
-    font-size: 24px;
+.help-card h4,
+.news-text h4 {
+    font-size: 20px;
     margin-bottom: 0;
+}
+
+.news-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 40%;
+    margin-left: 2%;
+    margin-bottom: 8%;
+    background-color: #5F6F52;
+}
+
+.news-text p {
+    width: 90%;
+    line-height: 1.5;
+    margin-left: 3%;
+    color: #F2F1EB;
+}
+
+.news-text h4 {
+    margin-left: 3%;
+    color: #F2F1EB;
+}
+
+.news-card-image {
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.news-card-image img {
+    height: 100%;
+    width: auto;
+    max-width: 100%;
 }
