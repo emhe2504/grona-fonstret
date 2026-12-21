@@ -1,0 +1,52 @@
+.hero {
+    position: relative;
+    width: 100%;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-content {
+    position: absolute;
+    width: 30%;
+    top: 40%;
+    left: 10%;
+    transform: translateY(-50%);
+    background-color: rgba(242, 241, 235, 0.85);
+    padding: 3% 2%;
+    color: #5F6F52;
+}
+
+.hero-content h2 {
+    font-family: "Lora", serif;
+    font-size: 36px;
+    width: 90%;
+    padding-left: 3px;
+    padding-bottom: 1em;
+    border-bottom: 1px solid #5F6F52;
+}
+
+.hero-content h2 span {
+    display: block;
+    font-family: "Tangerine", cursive;
+    font-size: 45px;
+}
+
+.hero-content p {
+    margin-bottom: 8%;
+}
+
+.hero-content a {
+    text-decoration: none;
+    background-color: #5F6F52;
+    color: #F2F1EB;
+    padding: 2% 4%;
+    border-radius: 10px;
+}
+
+.hero-content a:hover {
+    background-color: #88AB8E;
+}

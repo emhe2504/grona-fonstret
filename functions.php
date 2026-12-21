@@ -233,3 +233,43 @@ function grona_fonstret_footer_customize_register($wp_customize)
     ]);
 }
 add_action('customize_register', 'grona_fonstret_footer_customize_register');
+
+
+
+// Anpassa startsidans innehåll
+function grona_fonstret_homepage_customize_register($wp_customize)
+{
+
+    //Lägga till sektion
+    $wp_customize->add_section('homepage_settings', [
+        'title' => 'Startsida',
+        'priority' => 32
+    ]);
+
+    //Spara valt bild-ID
+    $wp_customize->add_setting('hero_image', [
+        'default' => '',
+        'sanitize_callback' => 'absint'
+    ]);
+
+    //Möjlighet att välja bild
+    $wp_customize->add_control(
+        new WP_Customize_Media_Control($wp_customize, 'hero_image', [
+            'label' => 'Hero-bild',
+            'section' => 'homepage_settings',
+            'mime_type' => 'image'
+        ])
+    );
+
+    $wp_customize->add_setting('start_subtitle', [
+        'default' => 'Blommor för livets alla stunder',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    $wp_customize->add_control('start_subtitle', [
+        'label' => 'Underrubrik på startsidan',
+        'section' => 'homepage_settings',
+        'type' => 'text'
+    ]);
+}
+add_action('customize_register', 'grona_fonstret_homepage_customize_register');
