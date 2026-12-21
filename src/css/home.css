@@ -13,7 +13,7 @@
     position: absolute;
     width: 30%;
     top: 40%;
-    left: 10%;
+    left: 8%;
     transform: translateY(-50%);
     background-color: rgba(242, 241, 235, 0.85);
     padding: 3% 2%;
@@ -49,4 +49,64 @@
 
 .hero-content a:hover {
     background-color: #88AB8E;
+}
+
+.welcome {
+    width: 70%;
+    margin: 5% auto;
+    color: #5F6F52;
+    text-align: center;
+}
+
+.welcome h2 {
+    font-size: 36px;
+    margin-bottom: 0;
+}
+
+.welcome img {
+    height: 65px;
+    width: auto;
+}
+
+.welcome p {
+    line-height: 1.5;
+}
+
+.help h3,
+.news h3 {
+    font-size: 26px;
+    color: #5F6F52;
+    margin-left: 1%;
+}
+
+.help-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    width: 90%;
+    margin: 3% auto 8% auto;
+}
+
+.help-card {
+    border: 1px solid #5F6F52;
+    text-align: center;
+    background-color: white;
+}
+
+.help-card-image img {
+    display: block;
+    height: 270px;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.help-cards .help-card a {
+    color: #5F6F52;
+    text-decoration: none;
+}
+
+.help-card h3 {
+    font-size: 24px;
+    margin-bottom: 0;
 }

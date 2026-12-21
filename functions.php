@@ -261,13 +261,56 @@ function grona_fonstret_homepage_customize_register($wp_customize)
         ])
     );
 
+    //Sparar startsidans underrubrik
     $wp_customize->add_setting('start_subtitle', [
         'default' => 'Blommor för livets alla stunder',
         'sanitize_callback' => 'sanitize_text_field'
     ]);
 
+    //Skapar ett textfält där administratören kan ändra underrubriken
     $wp_customize->add_control('start_subtitle', [
         'label' => 'Underrubrik på startsidan',
+        'section' => 'homepage_settings',
+        'type' => 'text'
+    ]);
+
+    //Sparar startsidans dekorationsbild
+    $wp_customize->add_setting('decoration_image', [
+        'default' => '',
+        'sanitize_callback' => 'absint'
+    ]);
+
+    //Skapar möjlighet för administratören att välja en dekorationsbild
+    $wp_customize->add_control(
+        new WP_Customize_Media_Control($wp_customize, 'decoration_image', [
+            'label' => 'Dekorations-bild',
+            'section' => 'homepage_settings',
+            'mime_type' => 'image'
+        ])
+    );
+
+    //Sparar startsidans första sektionsrubrik
+    $wp_customize->add_setting('start_sectionhead_one', [
+        'default' => 'Hur kan vi hjälpa dig?',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    //Skapar ett textfält, möjlighet att ändra första sektionsrubriken
+    $wp_customize->add_control('start_sectionhead_one', [
+        'label' => 'Sektionsrubrik ett',
+        'section' => 'homepage_settings',
+        'type' => 'text'
+    ]);
+
+    //Sparar startsidans andra sektionsrubrik
+    $wp_customize->add_setting('start_sectionhead_two', [
+        'default' => 'Aktuellt just nu',
+        'sanitize_callback' => 'sanitize_text_field'
+    ]);
+
+    //Skapar ett textfält, möjlighet att ändra andra sektionsrubriken
+    $wp_customize->add_control('start_sectionhead_two', [
+        'label' => 'Sektionsrubrik två',
         'section' => 'homepage_settings',
         'type' => 'text'
     ]);
