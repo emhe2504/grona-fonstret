@@ -27,9 +27,11 @@
             </div>
 
             <div class="header-brand">
-                <h1><?php bloginfo('name'); ?></h1>
-                <h2><?php echo esc_html(get_theme_mod('header_subtitle', 'BLOMSTERHANDEL OCH FLORIST')); ?></h2>
-            </div>
+    <span class="site-name"><?php bloginfo('name'); ?></span>
+    <p class="site-subtitle">
+        <?php echo esc_html(get_theme_mod('header_subtitle', 'BLOMSTERHANDEL OCH FLORIST')); ?>
+    </p>
+</div>
 
         </div>
 

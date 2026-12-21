@@ -1,0 +1,30 @@
+.page-id-23 main {
+    width: 85%;
+    max-width: 1200px;
+    margin: 5% auto;
+    padding: 2%;
+    color: #5F6F52;
+    border: 1px solid #5F6F52;
+}
+
+.page-id-23 h1 {
+    text-align: center;
+    font-size: 100px;
+}
+
+.page-id-23 h2,
+.page-id-23 h3 {
+    font-family: "Lora", serif;
+    color: #5F6F52;
+    margin-top: 4%;
+}
+
+.page-id-23 p,
+.page-id-23 ul {
+    line-height: 1.5;
+}
+
+.page-id-23 article img {
+    width: 650px;
+    height: auto;
+}

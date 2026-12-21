@@ -16,13 +16,15 @@
     line-height: 0.5;
 }
 
-.header-brand h1 {
+.header-brand .site-name {
+    display: block;
     font-size: 135px;
     margin: 5px 0 25px 0;
     font-weight: 500;
+    font-family: "Tangerine", cursive;
 }
 
-.header-brand h2 {
+.header-brand .site-subtitle {
     font-size: 22px;
     font-weight: 400;
     width: 90%;
@@ -30,6 +32,7 @@
     padding-bottom: 1em;
     border-bottom: 1px solid #EEE7DA;
     text-align: center;
+    font-family: "Lora", serif;
 }
 
 .main-navigation {
