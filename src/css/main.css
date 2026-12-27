@@ -6,6 +6,7 @@
 @import './about.css';
 @import './pages.css';
 @import "./flowers.css";
+@import "./contact.css";
 
 /* Grundinställningar */
 * {

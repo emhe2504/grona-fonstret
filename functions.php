@@ -365,3 +365,12 @@ function grona_fonstret_register_product_categories()
 }
 
 add_action('init', 'grona_fonstret_register_product_categories');
+
+
+// Inställningar för Essential Form
+add_filter('essential_form_settings', function ($options) {
+
+    return array_merge($options, [
+        'email_to' => get_option('admin_email'),
+    ]);
+});
