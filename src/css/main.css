@@ -4,6 +4,8 @@
 @import './footer.css';
 @import './home.css';
 @import './about.css';
+@import './pages.css';
+@import "./flowers.css";
 
 /* Grundinställningar */
 * {

@@ -1,0 +1,47 @@
+/* Blommor – produktvisning */
+
+.flowers-page .product-section {
+    margin-top: 70px;
+}
+
+.flowers-page .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.flowers-page .product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.flowers-page .product-image {
+    height: 350px;
+}
+
+.flowers-page .product-image img {
+    height: 300px;
+    width: auto;
+}
+
+body.page .flowers-page .product-card h3 {
+    margin-top: 0;
+}
+
+.flowers-page .product-card p {
+    line-height: 1.5;
+    margin-top: 0;
+}
+
+/* Kistdekorationer */
+
+.flowers-page .coffin-image {
+    height: 250px;
+}
+
+.flowers-page .coffin-image img {
+    width: 100%;
+    height: auto;
+}

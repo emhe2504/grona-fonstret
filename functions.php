@@ -316,3 +316,52 @@ function grona_fonstret_homepage_customize_register($wp_customize)
     ]);
 }
 add_action('customize_register', 'grona_fonstret_homepage_customize_register');
+
+
+// Registrera innehållstypen Produkter
+function grona_fonstret_register_products()
+{
+    register_post_type('product', [
+        'labels' => [
+            'name' => 'Produkter',
+            'singular_name' => 'Produkt',
+            'add_new' => 'Lägg till produkt',
+            'add_new_item' => 'Lägg till ny produkt',
+            'edit_item' => 'Redigera produkt',
+            'all_items' => 'Alla produkter'
+        ],
+
+        'public' => true,
+        'has_archive' => false,
+        'menu_icon' => 'dashicons-basket',
+
+        'supports' => [
+            'title',
+            'editor',
+            'thumbnail'
+        ],
+
+        'show_in_rest' => true
+    ]);
+}
+
+add_action('init', 'grona_fonstret_register_products');
+
+// Registrera kategorier för produkter
+function grona_fonstret_register_product_categories()
+{
+    register_taxonomy('product_category', 'product', [
+        'labels' => [
+            'name' => 'Produktkategorier',
+            'singular_name' => 'Produktkategori',
+            'all_items' => 'Alla produktkategorier',
+            'edit_item' => 'Redigera kategori',
+            'add_new_item' => 'Lägg till ny kategori'
+        ],
+
+        'hierarchical' => true,
+        'show_in_rest' => true
+    ]);
+}
+
+add_action('init', 'grona_fonstret_register_product_categories');
