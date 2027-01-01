@@ -1,0 +1,36 @@
+/* Inredning – produktvisning */
+
+.interior-page .product-section {
+    margin-top: 70px;
+}
+
+.interior-page .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.interior-page .product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.interior-page .product-image {
+    height: 350px;
+}
+
+.interior-page .product-image img {
+    height: 300px;
+    width: auto;
+}
+
+body.page .interior-page .product-card h3 {
+    margin-top: 0;
+}
+
+.interior-page .product-card p {
+    line-height: 1.5;
+    margin-top: 0;
+}
