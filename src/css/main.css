@@ -8,6 +8,8 @@
 @import "./flowers.css";
 @import "./contact.css";
 @import "./interior.css";
+@import "./news.css";
+@import "./single.css";
 
 /* Grundinställningar */
 * {

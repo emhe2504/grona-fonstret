@@ -1,0 +1,27 @@
+.single-news-post {
+    width: 70%;
+    margin: 4% auto;
+    padding: 2%;
+    border: 1px solid #5F6F52;
+    border-radius: 10px;
+    text-align: center;
+    color: #5F6F52;
+}
+
+.single-news-post h1 {
+    font-size: 100px;
+}
+
+.single-news-post img {
+    width: 30%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 2%;
+}
+
+.single-news-content {
+    width: 85%;
+    margin: 0 auto;
+    line-height: 1.5;
+    text-align: left;
+}

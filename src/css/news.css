@@ -1,0 +1,22 @@
+.news-post-card {
+    display: grid;
+    width: 80%;
+    background-color: #f8e0d9;
+    margin: 5% auto;
+    padding: 4% 2%;
+    border-radius: 10px;
+    grid-template-columns: 1fr 1fr;
+}
+
+.news-post-text h2 a {
+    text-decoration: none;
+    color: #5F6F52;
+}
+
+.news-post-image {
+    text-align: center;
+}
+
+.news-post-image img {
+    border-radius: 10px;
+}
